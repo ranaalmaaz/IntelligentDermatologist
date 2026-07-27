@@ -21,6 +21,16 @@ if "chat_history" not in st.session_state:
 for message in st.session_state.chat_history:
     with st.chat_message(message["role"]):
         st.markdown(message["content"])
+        sources = message.get("sources", [])
+        if sources:
+            with st.expander(f"Sources ({len(sources)})"):
+                for s in sources:
+                    st.markdown(
+                        f"**{s['ingredient_name']}** — {s['chunk_type']} "
+                        f"(similarity: {s['score']})"
+                    )
+                    st.caption(s["text"])
+
 
 # Handle new input/message
 user_input = st.chat_input("Describe your skin (type, concerns, sensitivities)...")
@@ -36,6 +46,8 @@ if user_input:
         with st.spinner("Thinking..."):
             try:
                 reply = send_message(st.session_state.gemini_history, user_input)
+                output = reply["reply"]
+                sources = reply["sources"]
             except Exception as e:
                 # Log full details to the console/Replit logs — this is what
                 # actually tells you what's going wrong, not the user-facing message
@@ -74,15 +86,29 @@ if user_input:
                         "Check the console/logs for details."
                     )
         # Display the bot's reply
-        st.session_state.chat_history.append({"role": "assistant", "content": reply})
-        st.markdown(reply)
+        st.session_state.chat_history.append(
+            {"role": "assistant", "content": reply, "sources": sources}
+        )
+        st.markdown(output)
+        if sources:
+            with st.expander(f"Sources ({len(sources)})"):
+                for s in sources:
+                    st.markdown(
+                        f"**{s['ingredient_name']}** — {s['chunk_type']} "
+                        f"(similarity: {s['score']})"
+                    )
+                    st.caption(s["text"])
+
 
 # Sidebar
 with st.sidebar:
     st.subheader("About")
     st.write(
-        "This is a Phase 1 prototype. It gives general skincare suggestions "
-        "and always recommends seeing a dermatologist for persistent or severe issues."
+        "This prototype gives general skincare suggestions and always recommends "
+        "seeing a dermatologist for persistent or severe issues. Ingredient facts "
+        "(benefits, contraindications, and interactions) are grounded in a retrieved "
+        "knowledge base, shown as sources under each relevant reply — if nothing "
+        "relevant is found, it says so rather than guessing."
     )
     if st.button("Reset conversation"):
         st.session_state.chat_history = []

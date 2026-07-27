@@ -1,0 +1,1383 @@
+{
+  "knowledge_base_version": "1.0",
+  "description": "Phase 2 grounded-knowledge ingredient database for IntelligentDermatologist (SkinSense). One document per ingredient; chunk boundaries should follow ingredient (and optionally field) boundaries, not arbitrary character splits.",
+  "ingredient_count": 100,
+  "ingredients": [
+    {
+      "id": "retinol",
+      "name": "Retinol",
+      "aliases": [
+        "Vitamin A",
+        "Retinol (OTC retinoid)"
+      ],
+      "category": "Retinoid",
+      "benefits": "Increases skin cell turnover, boosts collagen production, and improves fine lines, texture, and mild acne over 8-12 weeks of consistent use.",
+      "contraindications": "Avoid during pregnancy and breastfeeding. Not recommended for very reactive or actively eczematous skin without easing in slowly.",
+      "interactions": [
+        {
+          "note": "Both are potent actives; using at the same time can increase irritation and reduce each other's stability. Most formulators recommend vitamin C in the morning and retinol at night rather than layering them together.",
+          "with": "Vitamin C (L-ascorbic acid)"
+        },
+        {
+          "note": "Combining exfoliating acids with retinol compounds irritation and dryness; alternate nights or use on different days, especially when starting out.",
+          "with": "AHAs/BHAs (glycolic, salicylic acid)"
+        },
+        {
+          "note": "Older data suggested benzoyl peroxide could oxidize and deactivate retinol; modern encapsulated retinol formulas are more stable, but many still recommend using them at separate times of day.",
+          "with": "Benzoyl peroxide"
+        }
+      ],
+      "usage_notes": "Start 2-3 nights per week, apply to fully dry skin, and always pair with daytime SPF since retinol increases photosensitivity."
+    },
+    {
+      "id": "retinaldehyde",
+      "name": "Retinaldehyde",
+      "aliases": [
+        "Retinal"
+      ],
+      "category": "Retinoid",
+      "benefits": "A retinoid one step closer to active retinoic acid than retinol, so it converts faster and tends to show visible results sooner.",
+      "contraindications": "Avoid during pregnancy and breastfeeding; can be more irritating than retinol at equivalent starting doses.",
+      "interactions": [
+        {
+          "note": "Same irritation-stacking risk as retinol; introduce gradually and avoid same-day layering when starting out.",
+          "with": "AHAs/BHAs"
+        }
+      ],
+      "usage_notes": "Introduce slowly (1-2 nights per week initially); pair with daytime SPF."
+    },
+    {
+      "id": "retinyl-palmitate",
+      "name": "Retinyl Palmitate",
+      "aliases": [
+        "Vitamin A Palmitate"
+      ],
+      "category": "Retinoid",
+      "benefits": "A mild, stable ester form of vitamin A; gentler than retinol but with weaker, slower anti-aging effects since it requires more conversion steps to become active.",
+      "contraindications": "Avoid during pregnancy and breastfeeding as a precaution, though it is the mildest retinoid form.",
+      "interactions": [],
+      "usage_notes": "Often used in daytime or sensitive-skin formulas due to its mildness; still worth pairing with SPF."
+    },
+    {
+      "id": "tretinoin",
+      "name": "Tretinoin",
+      "aliases": [
+        "All-trans retinoic acid",
+        "Retin-A"
+      ],
+      "category": "Retinoid (prescription)",
+      "benefits": "The most potent retinoid; prescription-strength treatment for acne and photoaging with the strongest clinical evidence for wrinkle reduction.",
+      "contraindications": "Contraindicated in pregnancy and breastfeeding. Not for use on broken, sunburned, or eczema-prone skin without medical guidance.",
+      "interactions": [
+        {
+          "note": "Can degrade tretinoin when applied together; use at different times of day (e.g. benzoyl peroxide AM, tretinoin PM).",
+          "with": "Benzoyl peroxide"
+        },
+        {
+          "note": "Significantly increases irritation and barrier disruption when combined; a dermatologist should guide any combination.",
+          "with": "AHAs/BHAs"
+        }
+      ],
+      "usage_notes": "Prescription only; requires medical supervision for dosing and frequency."
+    },
+    {
+      "id": "adapalene",
+      "name": "Adapalene",
+      "aliases": [
+        "Differin"
+      ],
+      "category": "Retinoid",
+      "benefits": "A synthetic retinoid primarily used for acne; more stable in sunlight and generally better tolerated than tretinoin.",
+      "contraindications": "Avoid during pregnancy. Can cause initial purging/irritation in the first few weeks.",
+      "interactions": [
+        {
+          "note": "Unlike tretinoin, adapalene is stable when combined with benzoyl peroxide and the two are often prescribed together.",
+          "with": "Benzoyl peroxide"
+        }
+      ],
+      "usage_notes": "Apply a pea-sized amount at night to dry skin; available over-the-counter at 0.1% in many countries."
+    },
+    {
+      "id": "bakuchiol",
+      "name": "Bakuchiol",
+      "aliases": [
+        "Plant-derived retinol alternative"
+      ],
+      "category": "Retinoid alternative",
+      "benefits": "A plant-derived compound that produces retinol-like improvements in fine lines and firmness without binding retinoid receptors, and with less irritation.",
+      "contraindications": "Generally well tolerated, including in pregnancy per limited available data, though patients should still confirm with a physician.",
+      "interactions": [
+        {
+          "note": "Unlike true retinoids, bakuchiol layers well with most other actives and is often marketed as the gentle alternative for sensitive users who cannot tolerate retinol.",
+          "with": "Vitamin C, AHAs/BHAs"
+        }
+      ],
+      "usage_notes": "Can be used morning or night, unlike photosensitizing retinoids."
+    },
+    {
+      "id": "salicylic-acid",
+      "name": "Salicylic Acid",
+      "aliases": [
+        "BHA",
+        "Beta hydroxy acid"
+      ],
+      "category": "Exfoliant (BHA)",
+      "benefits": "Oil-soluble acid that penetrates into pores to clear excess sebum and dead skin, making it effective for blackheads, whiteheads, and mild acne.",
+      "contraindications": "Avoid in aspirin/salicylate allergy. Use caution in pregnancy at high concentrations (leave-on, high % products); rinse-off low-dose products are generally considered lower risk but consult a physician.",
+      "interactions": [
+        {
+          "note": "Combining increases dryness and irritation; many people alternate AM/PM or alternate days rather than layering.",
+          "with": "Retinoids"
+        },
+        {
+          "note": "Can be combined but increases dryness; introduce gradually.",
+          "with": "Benzoyl peroxide"
+        }
+      ],
+      "usage_notes": "Start with lower concentrations (0.5-2%) a few times a week and increase frequency as tolerated."
+    },
+    {
+      "id": "glycolic-acid",
+      "name": "Glycolic Acid",
+      "aliases": [
+        "AHA",
+        "Alpha hydroxy acid"
+      ],
+      "category": "Exfoliant (AHA)",
+      "benefits": "The smallest AHA molecule, so it penetrates effectively to exfoliate the skin surface, improving texture, tone, and mild hyperpigmentation.",
+      "contraindications": "Increases photosensitivity; not recommended for very sensitive, broken, or actively inflamed skin.",
+      "interactions": [
+        {
+          "note": "Stacking two exfoliating/renewing actives compounds irritation; most guidance is to alternate nights.",
+          "with": "Retinoids"
+        },
+        {
+          "note": "Both work best at low pH, so they can be layered, but combined use may increase sensitivity for reactive skin.",
+          "with": "Vitamin C (L-ascorbic acid)"
+        }
+      ],
+      "usage_notes": "Always pair with daytime SPF; start 2-3x weekly and build tolerance."
+    },
+    {
+      "id": "lactic-acid",
+      "name": "Lactic Acid",
+      "aliases": [
+        "AHA"
+      ],
+      "category": "Exfoliant (AHA)",
+      "benefits": "A larger AHA molecule than glycolic acid, so it exfoliates more gently while also acting as a humectant, making it a good option for dry or sensitive skin.",
+      "contraindications": "Increases photosensitivity; patch test before full-face use on reactive skin.",
+      "interactions": [
+        {
+          "note": "Same irritation-stacking concern as other AHAs; alternate use rather than layering when starting out.",
+          "with": "Retinoids"
+        }
+      ],
+      "usage_notes": "Good starter AHA for beginners; pair with SPF."
+    },
+    {
+      "id": "mandelic-acid",
+      "name": "Mandelic Acid",
+      "aliases": [
+        "AHA"
+      ],
+      "category": "Exfoliant (AHA)",
+      "benefits": "A larger-molecule AHA with slower skin penetration, making it the gentlest common AHA and a good option for acne-prone or melanin-rich skin prone to post-inflammatory pigmentation.",
+      "contraindications": "Generally well tolerated; still increases sun sensitivity.",
+      "interactions": [
+        {
+          "note": "Lower irritation profile than glycolic acid but still benefits from gradual introduction alongside other actives.",
+          "with": "Retinoids/other acids"
+        }
+      ],
+      "usage_notes": "Often recommended as a first AHA for sensitive or acne-prone skin."
+    },
+    {
+      "id": "citric-acid",
+      "name": "Citric Acid",
+      "aliases": [
+        "AHA",
+        "pH adjuster"
+      ],
+      "category": "Exfoliant (AHA) / pH adjuster",
+      "benefits": "Used both as a mild exfoliant and, more commonly in modern formulas, as a pH-adjusting ingredient to stabilize other actives like vitamin C.",
+      "contraindications": "Can be irritating at higher concentrations used for exfoliation; more often present in trace amounts as a formulation aid.",
+      "interactions": [],
+      "usage_notes": "At exfoliating concentrations, treat like other AHAs and pair with SPF."
+    },
+    {
+      "id": "malic-acid",
+      "name": "Malic Acid",
+      "aliases": [
+        "AHA"
+      ],
+      "category": "Exfoliant (AHA)",
+      "benefits": "A mild AHA often used alongside glycolic or lactic acid in exfoliating blends to soften texture and support hydration.",
+      "contraindications": "Increases sun sensitivity; usually well tolerated at typical formulation concentrations.",
+      "interactions": [],
+      "usage_notes": "Commonly appears as a supporting acid in multi-acid exfoliants rather than as a standalone product."
+    },
+    {
+      "id": "tartaric-acid",
+      "name": "Tartaric Acid",
+      "aliases": [
+        "AHA"
+      ],
+      "category": "Exfoliant (AHA)",
+      "benefits": "An AHA used in exfoliating blends and as a pH stabilizer; contributes mild resurfacing benefits.",
+      "contraindications": "Increases sun sensitivity at exfoliating concentrations.",
+      "interactions": [],
+      "usage_notes": "Typically a supporting ingredient in multi-acid formulas rather than a standalone product."
+    },
+    {
+      "id": "gluconolactone",
+      "name": "Gluconolactone",
+      "aliases": [
+        "PHA",
+        "Polyhydroxy acid"
+      ],
+      "category": "Exfoliant (PHA)",
+      "benefits": "A polyhydroxy acid with a larger molecule than AHAs, giving gentle exfoliation plus humectant and antioxidant properties, with much less irritation.",
+      "contraindications": "Very well tolerated, including for rosacea-prone and post-procedure skin, though patch testing is still wise for very reactive skin.",
+      "interactions": [
+        {
+          "note": "Considered the gentlest exfoliating acid category and often layers acceptably where AHAs/BHAs would be too much, but stacking multiple actives still warrants caution.",
+          "with": "Other exfoliating acids"
+        }
+      ],
+      "usage_notes": "A good entry point for people who react to AHAs/BHAs."
+    },
+    {
+      "id": "azelaic-acid",
+      "name": "Azelaic Acid",
+      "aliases": [],
+      "category": "Multi-purpose (exfoliant, antibacterial, brightening)",
+      "benefits": "Reduces acne-causing bacteria, calms inflammation, fades post-acne redness and hyperpigmentation, and is often used for rosacea.",
+      "contraindications": "Generally considered safe in pregnancy (often recommended as a pregnancy-safe active), but confirm with a physician; mild tingling on application is common.",
+      "interactions": [
+        {
+          "note": "Layers well with most other actives with a lower irritation profile than many alternatives, making it a common bridge ingredient in combination routines.",
+          "with": "Other actives (retinoids, vitamin C, AHAs/BHAs)"
+        }
+      ],
+      "usage_notes": "Available OTC at lower % and by prescription at higher %; can be used AM or PM."
+    },
+    {
+      "id": "lactobionic-acid",
+      "name": "Lactobionic Acid",
+      "aliases": [
+        "PHA"
+      ],
+      "category": "Exfoliant (PHA)",
+      "benefits": "A polyhydroxy acid with strong antioxidant and humectant properties alongside gentle exfoliation, well suited to sensitive or aging skin.",
+      "contraindications": "Very well tolerated; minimal known contraindications.",
+      "interactions": [],
+      "usage_notes": "Common in gentle resurfacing serums aimed at sensitive skin."
+    },
+    {
+      "id": "l-ascorbic-acid",
+      "name": "L-Ascorbic Acid",
+      "aliases": [
+        "Vitamin C",
+        "Pure vitamin C"
+      ],
+      "category": "Antioxidant / brightening",
+      "benefits": "The most potent and well-studied form of vitamin C; boosts collagen synthesis, brightens hyperpigmentation, and provides antioxidant protection against UV/pollution damage.",
+      "contraindications": "Can sting or irritate sensitive skin, especially at concentrations above 15-20%. Unstable and prone to oxidizing (turning yellow/brown) once opened.",
+      "interactions": [
+        {
+          "note": "Both are strong actives best kept at separate times of day (vitamin C AM, retinoid PM) to reduce irritation and preserve stability.",
+          "with": "Retinoids"
+        },
+        {
+          "note": "Older research suggested niacinamide could reduce vitamin C's efficacy, but modern formulations show this is largely a non-issue at typical concentrations and the two are commonly combined.",
+          "with": "Niacinamide"
+        },
+        {
+          "note": "Can oxidize L-ascorbic acid and reduce its effectiveness; best used at different times of day.",
+          "with": "Benzoyl peroxide"
+        }
+      ],
+      "usage_notes": "Use in the morning under SPF for maximum antioxidant benefit; store away from light and air to slow oxidation."
+    },
+    {
+      "id": "sodium-ascorbyl-phosphate",
+      "name": "Sodium Ascorbyl Phosphate",
+      "aliases": [
+        "SAP",
+        "Vitamin C derivative"
+      ],
+      "category": "Antioxidant / brightening",
+      "benefits": "A stable, gentler vitamin C derivative with mild antibacterial and brightening effects; better tolerated than L-ascorbic acid.",
+      "contraindications": "Well tolerated by most skin types; less potent than pure L-ascorbic acid.",
+      "interactions": [],
+      "usage_notes": "A good option for sensitive skin or beginners to vitamin C."
+    },
+    {
+      "id": "magnesium-ascorbyl-phosphate",
+      "name": "Magnesium Ascorbyl Phosphate",
+      "aliases": [
+        "MAP",
+        "Vitamin C derivative"
+      ],
+      "category": "Antioxidant / brightening",
+      "benefits": "A stable, water-soluble vitamin C derivative that provides mild antioxidant and brightening benefits with low irritation.",
+      "contraindications": "Well tolerated; efficacy is milder than L-ascorbic acid.",
+      "interactions": [],
+      "usage_notes": "Common in daytime formulas aimed at sensitive skin."
+    },
+    {
+      "id": "ascorbyl-glucoside",
+      "name": "Ascorbyl Glucoside",
+      "aliases": [
+        "Vitamin C derivative"
+      ],
+      "category": "Antioxidant / brightening",
+      "benefits": "A stable vitamin C derivative that converts to active ascorbic acid in skin over time, offering brightening with lower irritation risk.",
+      "contraindications": "Generally well tolerated.",
+      "interactions": [],
+      "usage_notes": "Often combined with other brightening actives like niacinamide or alpha arbutin."
+    },
+    {
+      "id": "ethyl-ascorbic-acid",
+      "name": "Ethyl Ascorbic Acid",
+      "aliases": [
+        "3-O-Ethyl Ascorbic Acid"
+      ],
+      "category": "Antioxidant / brightening",
+      "benefits": "A stable, oil- and water-soluble vitamin C derivative that offers efficacy closer to pure L-ascorbic acid with better shelf stability and less irritation.",
+      "contraindications": "Generally well tolerated.",
+      "interactions": [],
+      "usage_notes": "A good middle ground between potency and gentleness among vitamin C forms."
+    },
+    {
+      "id": "tetrahexyldecyl-ascorbate",
+      "name": "Tetrahexyldecyl Ascorbate",
+      "aliases": [
+        "Oil-soluble vitamin C"
+      ],
+      "category": "Antioxidant / brightening",
+      "benefits": "An oil-soluble, highly stable vitamin C derivative well suited to oil-based formulas and layering under moisturizer without oxidizing quickly.",
+      "contraindications": "Well tolerated; considered one of the more stable and non-irritating vitamin C forms.",
+      "interactions": [],
+      "usage_notes": "Common in facial oils and richer serums."
+    },
+    {
+      "id": "niacinamide",
+      "name": "Niacinamide",
+      "aliases": [
+        "Vitamin B3",
+        "Nicotinamide"
+      ],
+      "category": "Multi-purpose (barrier, brightening, oil control)",
+      "benefits": "Strengthens the skin barrier, reduces redness and enlarged pore appearance, regulates oil production, and fades hyperpigmentation over time.",
+      "contraindications": "Very well tolerated by most skin types; rare flushing reported at very high concentrations (10%+) or in combination with certain vitamin C forms.",
+      "interactions": [
+        {
+          "note": "Historically thought to reduce each other's efficacy or cause flushing when combined; modern formulation science shows this is a minor, mostly outdated concern at typical use concentrations and pH.",
+          "with": "L-ascorbic acid"
+        },
+        {
+          "note": "Niacinamide is barrier-supportive and often paired with stronger actives specifically to offset the dryness/irritation those actives can cause.",
+          "with": "Retinoids, AHAs/BHAs"
+        }
+      ],
+      "usage_notes": "Works well AM or PM, layered with most other ingredients; typical effective range is 2-10%."
+    },
+    {
+      "id": "panthenol",
+      "name": "Panthenol",
+      "aliases": [
+        "Provitamin B5",
+        "Vitamin B5"
+      ],
+      "category": "Humectant / soothing",
+      "benefits": "Converts to pantothenic acid in skin, improving hydration, supporting barrier repair, and calming irritation and redness.",
+      "contraindications": "Very well tolerated; rare contact sensitivity reported.",
+      "interactions": [],
+      "usage_notes": "Commonly used to soothe skin after or alongside active ingredients like retinoids and acids."
+    },
+    {
+      "id": "tocopherol",
+      "name": "Tocopherol",
+      "aliases": [
+        "Vitamin E"
+      ],
+      "category": "Antioxidant",
+      "benefits": "A fat-soluble antioxidant that protects against UV and free-radical damage and helps stabilize other antioxidants like vitamin C.",
+      "contraindications": "Can cause contact dermatitis in a small subset of users, particularly with pure/high-concentration oil forms.",
+      "interactions": [
+        {
+          "note": "The two are commonly combined (often with ferulic acid) because vitamin E helps stabilize and regenerate vitamin C, a well-documented synergistic pairing.",
+          "with": "L-ascorbic acid"
+        }
+      ],
+      "usage_notes": "Often included in vitamin C serums and moisturizers as a stabilizer and secondary antioxidant."
+    },
+    {
+      "id": "hyaluronic-acid",
+      "name": "Hyaluronic Acid",
+      "aliases": [
+        "HA"
+      ],
+      "category": "Humectant",
+      "benefits": "A humectant that binds up to 1000x its weight in water, plumping skin and improving hydration and the appearance of fine lines.",
+      "contraindications": "In very low-humidity environments, high-molecular-weight HA applied without a moisturizer sealant can pull moisture from deeper skin layers rather than the air, worsening dryness; layering with an occlusive helps.",
+      "interactions": [
+        {
+          "note": "Frequently layered with irritating actives specifically to offset dryness; considered safe to combine with virtually everything.",
+          "with": "Actives (retinoids, acids)"
+        }
+      ],
+      "usage_notes": "Apply to damp skin and seal with a moisturizer for best results."
+    },
+    {
+      "id": "sodium-hyaluronate",
+      "name": "Sodium Hyaluronate",
+      "aliases": [
+        "HA salt form"
+      ],
+      "category": "Humectant",
+      "benefits": "The salt form of hyaluronic acid; smaller molecular size allows deeper penetration and often better stability in formulas than pure HA.",
+      "contraindications": "Same low-humidity consideration as hyaluronic acid.",
+      "interactions": [],
+      "usage_notes": "Functionally similar to hyaluronic acid; often used interchangeably in formulas."
+    },
+    {
+      "id": "glycerin",
+      "name": "Glycerin",
+      "aliases": [
+        "Glycerol"
+      ],
+      "category": "Humectant",
+      "benefits": "One of the most effective and well-studied humectants; draws water into the skin and supports barrier function.",
+      "contraindications": "Very well tolerated; extremely rare sensitivity.",
+      "interactions": [],
+      "usage_notes": "A near-universal base ingredient found in most moisturizers and serums."
+    },
+    {
+      "id": "propylene-glycol",
+      "name": "Propylene Glycol",
+      "aliases": [],
+      "category": "Humectant / penetration enhancer",
+      "benefits": "A humectant and solvent that helps other ingredients penetrate skin and keeps formulas from drying out.",
+      "contraindications": "Can cause contact irritation or allergic dermatitis in a subset of sensitive individuals.",
+      "interactions": [],
+      "usage_notes": "Common in a wide range of formula types; patch test if you have known sensitivity."
+    },
+    {
+      "id": "butylene-glycol",
+      "name": "Butylene Glycol",
+      "aliases": [],
+      "category": "Humectant / solvent",
+      "benefits": "A lightweight humectant and solvent that improves texture and helps active ingredients disperse evenly in a formula.",
+      "contraindications": "Generally well tolerated; occasional mild irritation in very sensitive skin.",
+      "interactions": [],
+      "usage_notes": "Common supporting ingredient in serums and essences."
+    },
+    {
+      "id": "urea",
+      "name": "Urea",
+      "aliases": [
+        "Carbamide"
+      ],
+      "category": "Humectant / keratolytic",
+      "benefits": "At low concentrations acts as a humectant; at higher concentrations (10%+) it also gently breaks down excess keratin, making it effective for very dry, rough, or thickened skin.",
+      "contraindications": "Can sting on broken or highly irritated skin, particularly at higher concentrations.",
+      "interactions": [],
+      "usage_notes": "Higher-concentration urea creams are often used for very dry areas like heels, elbows, and eczema-prone skin."
+    },
+    {
+      "id": "sodium-pca",
+      "name": "Sodium PCA",
+      "aliases": [],
+      "category": "Humectant",
+      "benefits": "A natural component of skin's own moisturizing factor; draws and holds water in the skin effectively.",
+      "contraindications": "Very well tolerated.",
+      "interactions": [],
+      "usage_notes": "Commonly paired with other humectants like glycerin and hyaluronic acid."
+    },
+    {
+      "id": "betaine",
+      "name": "Betaine",
+      "aliases": [
+        "Trimethylglycine"
+      ],
+      "category": "Humectant / soothing",
+      "benefits": "A humectant derived from sugar beets that hydrates skin and helps calm irritation from other actives.",
+      "contraindications": "Very well tolerated.",
+      "interactions": [],
+      "usage_notes": "Frequently included in formulas alongside stronger actives to offset dryness."
+    },
+    {
+      "id": "polyglutamic-acid",
+      "name": "Polyglutamic Acid",
+      "aliases": [
+        "PGA"
+      ],
+      "category": "Humectant",
+      "benefits": "A humectant that can hold even more water than hyaluronic acid and forms a light film on skin that reduces water loss.",
+      "contraindications": "Very well tolerated.",
+      "interactions": [],
+      "usage_notes": "Often paired with hyaluronic acid for layered hydration."
+    },
+    {
+      "id": "aloe-vera",
+      "name": "Aloe Vera",
+      "aliases": [
+        "Aloe barbadensis leaf juice"
+      ],
+      "category": "Soothing / humectant",
+      "benefits": "Soothes irritation and redness, provides light hydration, and has mild anti-inflammatory properties.",
+      "contraindications": "Some individuals, particularly those with latex allergies, may react to aloe; patch test if sensitive.",
+      "interactions": [],
+      "usage_notes": "Commonly used as a calming base after sun exposure or alongside exfoliating actives."
+    },
+    {
+      "id": "matrixyl",
+      "name": "Matrixyl (Palmitoyl Pentapeptide-4)",
+      "aliases": [
+        "Palmitoyl Pentapeptide-4"
+      ],
+      "category": "Peptide",
+      "benefits": "A signal peptide that stimulates collagen production, improving the appearance of fine lines and skin firmness over consistent use.",
+      "contraindications": "Generally very well tolerated; minimal known contraindications.",
+      "interactions": [
+        {
+          "note": "Peptides can be less stable in very acidic formulas; layering isn't unsafe but efficacy may be reduced if pH conflicts within the same product.",
+          "with": "AHAs/BHAs at very low pH"
+        }
+      ],
+      "usage_notes": "Effects build over 8-12 weeks of consistent use; commonly found in anti-aging serums."
+    },
+    {
+      "id": "copper-peptides",
+      "name": "Copper Peptides",
+      "aliases": [
+        "GHK-Cu"
+      ],
+      "category": "Peptide",
+      "benefits": "Support collagen and elastin production and have wound-healing properties, often used for firmness and post-procedure skin recovery.",
+      "contraindications": "Generally well tolerated; can oxidize and lose efficacy when combined with strong antioxidants.",
+      "interactions": [
+        {
+          "note": "Copper peptides can interact with and potentially neutralize the efficacy of vitamin C and strong acids if layered in the same step; most guidance suggests separating them by time of day or routine step.",
+          "with": "Vitamin C, direct acids"
+        }
+      ],
+      "usage_notes": "Best used in a separate step from vitamin C or strong acids, e.g. different times of day."
+    },
+    {
+      "id": "argireline",
+      "name": "Argireline (Acetyl Hexapeptide-8)",
+      "aliases": [
+        "Acetyl Hexapeptide-8"
+      ],
+      "category": "Peptide",
+      "benefits": "A 'Botox-like' peptide that mildly relaxes facial muscle micro-contractions, softening the look of expression lines like crow's feet.",
+      "contraindications": "Very well tolerated topically; effects are subtle compared to injectable neuromodulators.",
+      "interactions": [],
+      "usage_notes": "Often marketed for expression-line areas like the forehead and around the eyes."
+    },
+    {
+      "id": "palmitoyl-tripeptide-1",
+      "name": "Palmitoyl Tripeptide-1",
+      "aliases": [],
+      "category": "Peptide",
+      "benefits": "A signal peptide that supports collagen synthesis and skin repair, often combined with other peptides for anti-aging effects.",
+      "contraindications": "Generally very well tolerated.",
+      "interactions": [],
+      "usage_notes": "Commonly found in multi-peptide anti-aging serums."
+    },
+    {
+      "id": "ceramide-np",
+      "name": "Ceramide NP",
+      "aliases": [
+        "Ceramides"
+      ],
+      "category": "Barrier lipid",
+      "benefits": "A key lipid naturally found in the skin barrier; replenishing ceramides improves moisture retention and reduces sensitivity and transepidermal water loss.",
+      "contraindications": "Very well tolerated; essentially no known contraindications.",
+      "interactions": [
+        {
+          "note": "Frequently paired specifically to support the barrier while using irritating actives; a well-documented complementary combination.",
+          "with": "Retinoids, AHAs/BHAs"
+        }
+      ],
+      "usage_notes": "Look for formulas combining ceramides, cholesterol, and fatty acids in roughly a 3:1:1 ratio, which mimics the skin's natural barrier composition."
+    },
+    {
+      "id": "cholesterol",
+      "name": "Cholesterol",
+      "aliases": [],
+      "category": "Barrier lipid",
+      "benefits": "A lipid that, alongside ceramides and fatty acids, helps restore and maintain the skin's protective barrier.",
+      "contraindications": "Very well tolerated.",
+      "interactions": [
+        {
+          "note": "Works synergistically as part of the skin's natural 3:1:1 ceramide-cholesterol-fatty acid barrier ratio.",
+          "with": "Ceramides, fatty acids"
+        }
+      ],
+      "usage_notes": "Rarely used alone; typically part of barrier-repair moisturizer blends."
+    },
+    {
+      "id": "linoleic-acid",
+      "name": "Linoleic Acid",
+      "aliases": [
+        "Omega-6 fatty acid"
+      ],
+      "category": "Barrier lipid / fatty acid",
+      "benefits": "An essential fatty acid that supports barrier repair and is associated with less clogged pores compared to oleic-acid-dominant oils.",
+      "contraindications": "Very well tolerated.",
+      "interactions": [],
+      "usage_notes": "Present in oils like rosehip and sunflower seed oil; often recommended for acne-prone skin over oleic-acid-heavy oils."
+    },
+    {
+      "id": "squalane",
+      "name": "Squalane",
+      "aliases": [
+        "Hydrogenated squalene"
+      ],
+      "category": "Emollient",
+      "benefits": "A lightweight, non-comedogenic emollient that mimics skin's natural sebum, providing moisture without heaviness.",
+      "contraindications": "Very well tolerated by nearly all skin types, including acne-prone skin.",
+      "interactions": [],
+      "usage_notes": "Can be used alone as a light moisturizer/oil or layered under heavier creams."
+    },
+    {
+      "id": "jojoba-oil",
+      "name": "Jojoba Oil",
+      "aliases": [],
+      "category": "Emollient (oil)",
+      "benefits": "Chemically similar to skin's natural sebum; moisturizes without heaviness and is considered low on the comedogenic scale.",
+      "contraindications": "Rare nut-adjacent allergy reactions reported, though jojoba is technically a seed oil.",
+      "interactions": [],
+      "usage_notes": "Suitable for most skin types including oily/acne-prone skin."
+    },
+    {
+      "id": "argan-oil",
+      "name": "Argan Oil",
+      "aliases": [],
+      "category": "Emollient (oil)",
+      "benefits": "Rich in vitamin E and fatty acids; moisturizes, softens, and adds antioxidant protection.",
+      "contraindications": "Tree nut-derived; avoid with tree nut allergies.",
+      "interactions": [],
+      "usage_notes": "Often used on hair and skin; moderate comedogenic rating suitable for most but not the most acne-prone skin."
+    },
+    {
+      "id": "rosehip-oil",
+      "name": "Rosehip Oil",
+      "aliases": [],
+      "category": "Emollient (oil)",
+      "benefits": "High in linoleic acid and vitamin A precursors; supports skin regeneration, hydration, and mild brightening of scars/hyperpigmentation.",
+      "contraindications": "Generally well tolerated; can oxidize quickly once opened, reducing efficacy and potentially causing irritation if rancid.",
+      "interactions": [
+        {
+          "note": "Contains trace natural retinoid precursors, so combining with prescription retinoids may modestly increase overall retinoid load; usually not a significant concern.",
+          "with": "Retinoids"
+        }
+      ],
+      "usage_notes": "Store away from heat/light and use within a few months of opening."
+    },
+    {
+      "id": "marula-oil",
+      "name": "Marula Oil",
+      "aliases": [],
+      "category": "Emollient (oil)",
+      "benefits": "High in oleic acid and antioxidants; deeply moisturizing and fast-absorbing.",
+      "contraindications": "Generally well tolerated; higher oleic acid content means slightly higher comedogenic potential for very acne-prone skin.",
+      "interactions": [],
+      "usage_notes": "Best suited for normal-to-dry skin types."
+    },
+    {
+      "id": "tea-tree-oil",
+      "name": "Tea Tree Oil",
+      "aliases": [
+        "Melaleuca oil"
+      ],
+      "category": "Antibacterial (essential oil)",
+      "benefits": "Has natural antibacterial and anti-inflammatory properties, making it a popular spot treatment for acne.",
+      "contraindications": "Can cause significant irritation or allergic contact dermatitis, especially undiluted; not recommended for very sensitive skin without dilution.",
+      "interactions": [
+        {
+          "note": "Combining with other drying/irritating actives compounds irritation risk; best used as a targeted spot treatment rather than all-over alongside other actives.",
+          "with": "Other actives (retinoids, acids, benzoyl peroxide)"
+        }
+      ],
+      "usage_notes": "Always dilute before applying; never use undiluted essential oil directly on skin."
+    },
+    {
+      "id": "mineral-oil",
+      "name": "Mineral Oil",
+      "aliases": [
+        "Paraffinum liquidum"
+      ],
+      "category": "Occlusive",
+      "benefits": "A highly effective, inert occlusive that seals in moisture and protects the skin barrier; despite reputation, cosmetic-grade mineral oil is non-comedogenic and well tolerated.",
+      "contraindications": "Very rare sensitivity; considered safe by dermatology despite popular misconceptions about clogging pores.",
+      "interactions": [],
+      "usage_notes": "Common in barrier creams and ointments for very dry or compromised skin."
+    },
+    {
+      "id": "coconut-oil",
+      "name": "Coconut Oil",
+      "aliases": [],
+      "category": "Emollient (oil)",
+      "benefits": "Deeply moisturizing and has mild antimicrobial properties; effective for very dry skin and body use.",
+      "contraindications": "Highly comedogenic; commonly triggers breakouts when used on the face, especially for acne-prone skin.",
+      "interactions": [],
+      "usage_notes": "Generally better suited for body use than facial use, particularly for those prone to congestion or acne."
+    },
+    {
+      "id": "grapeseed-oil",
+      "name": "Grapeseed Oil",
+      "aliases": [],
+      "category": "Emollient (oil)",
+      "benefits": "Lightweight, high in linoleic acid and antioxidants; absorbs quickly without heaviness.",
+      "contraindications": "Generally well tolerated; grape allergy is rare but possible.",
+      "interactions": [],
+      "usage_notes": "A good lightweight oil option for combination or acne-prone skin."
+    },
+    {
+      "id": "sunflower-seed-oil",
+      "name": "Sunflower Seed Oil",
+      "aliases": [],
+      "category": "Emollient (oil)",
+      "benefits": "High in linoleic acid and vitamin E; supports barrier repair and is considered low-comedogenic.",
+      "contraindications": "Generally well tolerated; seed allergy is rare but possible.",
+      "interactions": [],
+      "usage_notes": "Often recommended for acne-prone or sensitive skin over heavier oleic-acid-rich oils."
+    },
+    {
+      "id": "ferulic-acid",
+      "name": "Ferulic Acid",
+      "aliases": [],
+      "category": "Antioxidant",
+      "benefits": "A plant-derived antioxidant that neutralizes free radicals and, notably, stabilizes and enhances the efficacy of vitamin C and vitamin E when combined.",
+      "contraindications": "Very well tolerated on its own.",
+      "interactions": [
+        {
+          "note": "The classic vitamin C + E + ferulic acid combination is well documented to be more photoprotective and stable together than any ingredient alone.",
+          "with": "Vitamin C and Vitamin E"
+        }
+      ],
+      "usage_notes": "Most effective as part of a stabilized antioxidant serum rather than used in isolation."
+    },
+    {
+      "id": "resveratrol",
+      "name": "Resveratrol",
+      "aliases": [],
+      "category": "Antioxidant",
+      "benefits": "A potent plant-derived antioxidant that helps combat oxidative stress and supports collagen preservation.",
+      "contraindications": "Very well tolerated; minimal known contraindications.",
+      "interactions": [],
+      "usage_notes": "Often combined with other antioxidants like vitamin C and ferulic acid in serums."
+    },
+    {
+      "id": "green-tea-extract",
+      "name": "Green Tea Extract (EGCG)",
+      "aliases": [
+        "Camellia Sinensis Leaf Extract",
+        "EGCG"
+      ],
+      "category": "Antioxidant / anti-inflammatory",
+      "benefits": "Rich in polyphenols (EGCG) with antioxidant, anti-inflammatory, and mild oil-regulating properties.",
+      "contraindications": "Very well tolerated; rare caffeine-related sensitivity in leave-on high concentrations.",
+      "interactions": [],
+      "usage_notes": "Commonly found in serums and toners for oily or acne-prone skin."
+    },
+    {
+      "id": "coenzyme-q10",
+      "name": "Coenzyme Q10",
+      "aliases": [
+        "Ubiquinone"
+      ],
+      "category": "Antioxidant",
+      "benefits": "A naturally occurring antioxidant that declines with age; topical application supports cellular energy and helps reduce the appearance of fine lines.",
+      "contraindications": "Very well tolerated.",
+      "interactions": [],
+      "usage_notes": "Often included in anti-aging night creams and eye creams."
+    },
+    {
+      "id": "astaxanthin",
+      "name": "Astaxanthin",
+      "aliases": [],
+      "category": "Antioxidant",
+      "benefits": "One of the most potent naturally occurring antioxidants; helps reduce oxidative stress and support skin elasticity.",
+      "contraindications": "Very well tolerated topically.",
+      "interactions": [],
+      "usage_notes": "Often found in premium anti-aging serums, sometimes combined with other antioxidants."
+    },
+    {
+      "id": "zinc-oxide",
+      "name": "Zinc Oxide",
+      "aliases": [
+        "Mineral sunscreen filter"
+      ],
+      "category": "Sunscreen filter (mineral)",
+      "benefits": "A broad-spectrum physical/mineral UV filter that sits on the skin's surface and reflects UVA/UVB rays; also has mild anti-inflammatory properties.",
+      "contraindications": "Very well tolerated, including for sensitive and rosacea-prone skin; can leave a white cast, especially non-tinted formulas.",
+      "interactions": [],
+      "usage_notes": "A good sunscreen choice to layer over active-ingredient routines, since it sits on top of skin rather than being absorbed."
+    },
+    {
+      "id": "titanium-dioxide",
+      "name": "Titanium Dioxide",
+      "aliases": [
+        "Mineral sunscreen filter"
+      ],
+      "category": "Sunscreen filter (mineral)",
+      "benefits": "A physical/mineral UV filter primarily effective against UVB and shorter UVA rays; often paired with zinc oxide for broader coverage.",
+      "contraindications": "Very well tolerated; can leave white cast, particularly in higher concentrations.",
+      "interactions": [],
+      "usage_notes": "Frequently combined with zinc oxide in mineral sunscreens for fuller-spectrum protection."
+    },
+    {
+      "id": "avobenzone",
+      "name": "Avobenzone",
+      "aliases": [
+        "Chemical sunscreen filter"
+      ],
+      "category": "Sunscreen filter (chemical)",
+      "benefits": "The most common UVA-protective chemical filter in many sunscreens; absorbs into skin rather than sitting on top.",
+      "contraindications": "Degrades in sunlight unless stabilized with other filters (like octocrylene); can cause irritation in sensitive individuals.",
+      "interactions": [
+        {
+          "note": "Frequently combined specifically because octocrylene photostabilizes avobenzone, preventing it from breaking down under UV exposure.",
+          "with": "Octocrylene"
+        }
+      ],
+      "usage_notes": "Reapply every 2 hours, more frequently than mineral filters, due to photodegradation."
+    },
+    {
+      "id": "octinoxate",
+      "name": "Octinoxate",
+      "aliases": [
+        "Chemical sunscreen filter"
+      ],
+      "category": "Sunscreen filter (chemical)",
+      "benefits": "A UVB-protective chemical filter commonly used in combination sunscreens.",
+      "contraindications": "Some evidence of hormone-disrupting potential in animal studies at high doses; regulatory status varies by country (banned in some regions like Hawaii for reef impact).",
+      "interactions": [],
+      "usage_notes": "Often combined with UVA filters like avobenzone for broader protection."
+    },
+    {
+      "id": "octocrylene",
+      "name": "Octocrylene",
+      "aliases": [
+        "Chemical sunscreen filter"
+      ],
+      "category": "Sunscreen filter (chemical)",
+      "benefits": "A UVB filter that also photostabilizes other chemical filters, particularly avobenzone.",
+      "contraindications": "Rare contact allergy reported; some environmental concern regarding coral reef impact.",
+      "interactions": [
+        {
+          "note": "Commonly paired specifically to stabilize avobenzone against UV degradation.",
+          "with": "Avobenzone"
+        }
+      ],
+      "usage_notes": "Found in many broad-spectrum chemical sunscreens."
+    },
+    {
+      "id": "homosalate",
+      "name": "Homosalate",
+      "aliases": [
+        "Chemical sunscreen filter"
+      ],
+      "category": "Sunscreen filter (chemical)",
+      "benefits": "A UVB filter used to boost SPF in combination sunscreen formulas.",
+      "contraindications": "Some regulatory scrutiny (EU has proposed concentration limits) over potential hormone-disrupting effects at high doses; considered safe at regulated use levels by most authorities.",
+      "interactions": [],
+      "usage_notes": "Typically used alongside other UV filters rather than alone."
+    },
+    {
+      "id": "oxybenzone",
+      "name": "Oxybenzone",
+      "aliases": [
+        "Benzophenone-3"
+      ],
+      "category": "Sunscreen filter (chemical)",
+      "benefits": "A broad-spectrum chemical UV filter effective against both UVA and UVB.",
+      "contraindications": "One of the more common sunscreen allergens; banned in some regions (e.g. parts of Hawaii, Key West) due to coral reef toxicity concerns.",
+      "interactions": [],
+      "usage_notes": "Increasingly being phased out of newer formulas in favor of other filters."
+    },
+    {
+      "id": "tinosorb-s",
+      "name": "Tinosorb S",
+      "aliases": [
+        "Bemotrizinol"
+      ],
+      "category": "Sunscreen filter (chemical, non-US)",
+      "benefits": "A broad-spectrum, highly photostable UV filter widely used in European and Asian sunscreens; also helps stabilize other filters like avobenzone.",
+      "contraindications": "Very well tolerated; not FDA-approved for use in the US as of most recent filings, though approved elsewhere.",
+      "interactions": [],
+      "usage_notes": "Not available in most US sunscreens; commonly found in Korean, Japanese, and European formulas."
+    },
+    {
+      "id": "centella-asiatica",
+      "name": "Centella Asiatica (Cica)",
+      "aliases": [
+        "Cica",
+        "Gotu kola"
+      ],
+      "category": "Soothing / barrier repair",
+      "benefits": "Calms inflammation, supports wound healing and barrier repair, and is widely used for redness-prone and post-procedure skin.",
+      "contraindications": "Very well tolerated; rare contact sensitivity.",
+      "interactions": [
+        {
+          "note": "Frequently paired with irritating actives specifically to soothe and support barrier recovery.",
+          "with": "Retinoids, AHAs/BHAs"
+        }
+      ],
+      "usage_notes": "A staple in Korean skincare 'cica' lines targeted at sensitive and compromised skin."
+    },
+    {
+      "id": "allantoin",
+      "name": "Allantoin",
+      "aliases": [],
+      "category": "Soothing",
+      "benefits": "Softens skin and calms irritation; often included to counterbalance harsher actives in a formula.",
+      "contraindications": "Very well tolerated; minimal known contraindications.",
+      "interactions": [],
+      "usage_notes": "Common supporting ingredient in exfoliating and acne treatment products."
+    },
+    {
+      "id": "bisabolol",
+      "name": "Bisabolol",
+      "aliases": [
+        "Alpha-Bisabolol"
+      ],
+      "category": "Soothing (from chamomile)",
+      "benefits": "An anti-inflammatory compound derived from chamomile that calms redness and irritation.",
+      "contraindications": "Very well tolerated; rare chamomile-family sensitivity.",
+      "interactions": [],
+      "usage_notes": "Frequently included in soothing serums and post-active recovery products."
+    },
+    {
+      "id": "colloidal-oatmeal",
+      "name": "Colloidal Oatmeal",
+      "aliases": [
+        "Avena Sativa"
+      ],
+      "category": "Soothing / barrier",
+      "benefits": "Reduces itching and irritation and supports barrier repair; FDA-recognized skin protectant for eczema and dry, irritated skin.",
+      "contraindications": "Rare oat allergy/sensitivity, more common in those with wheat/gluten allergies due to cross-contamination risk in non-certified products.",
+      "interactions": [],
+      "usage_notes": "Commonly used in body washes and lotions for sensitive or eczema-prone skin."
+    },
+    {
+      "id": "licorice-root-extract",
+      "name": "Licorice Root Extract",
+      "aliases": [
+        "Glycyrrhiza Glabra"
+      ],
+      "category": "Brightening / soothing",
+      "benefits": "Contains glabridin, which inhibits melanin production for brightening, alongside anti-inflammatory soothing effects.",
+      "contraindications": "Very well tolerated topically; oral licorice has separate systemic contraindications not relevant to topical skincare use.",
+      "interactions": [
+        {
+          "note": "Commonly combined in brightening formulas; no known negative interaction.",
+          "with": "Other brightening actives (niacinamide, vitamin C, alpha arbutin)"
+        }
+      ],
+      "usage_notes": "A gentler brightening option often used alongside or as an alternative to hydroquinone."
+    },
+    {
+      "id": "chamomile-extract",
+      "name": "Chamomile Extract",
+      "aliases": [
+        "Matricaria Chamomilla"
+      ],
+      "category": "Soothing",
+      "benefits": "Calms redness and irritation with mild anti-inflammatory and antioxidant properties.",
+      "contraindications": "Can cause allergic reactions in those sensitive to ragweed and related plants.",
+      "interactions": [],
+      "usage_notes": "Common in calming toners and sensitive-skin formulas."
+    },
+    {
+      "id": "calendula-extract",
+      "name": "Calendula Extract",
+      "aliases": [
+        "Marigold extract"
+      ],
+      "category": "Soothing",
+      "benefits": "Anti-inflammatory and mildly antimicrobial; supports healing of minor irritation and compromised skin.",
+      "contraindications": "Can cause allergic reactions in those sensitive to the daisy/ragweed family.",
+      "interactions": [],
+      "usage_notes": "Common in balms and creams for sensitive or reactive skin."
+    },
+    {
+      "id": "alpha-arbutin",
+      "name": "Alpha Arbutin",
+      "aliases": [],
+      "category": "Brightening",
+      "benefits": "A tyrosinase inhibitor that reduces melanin production, fading dark spots and hyperpigmentation with a lower irritation profile than hydroquinone.",
+      "contraindications": "Very well tolerated; results take consistent use over 8-12+ weeks.",
+      "interactions": [
+        {
+          "note": "Commonly layered with other brightening actives for compounded effect; no known negative interaction.",
+          "with": "Vitamin C, niacinamide, azelaic acid"
+        }
+      ],
+      "usage_notes": "Can be used AM or PM; pair with daily SPF, since unprotected sun exposure undermines brightening progress."
+    },
+    {
+      "id": "kojic-acid",
+      "name": "Kojic Acid",
+      "aliases": [],
+      "category": "Brightening",
+      "benefits": "A tyrosinase-inhibiting brightening agent derived from fungi, used to fade hyperpigmentation and melasma.",
+      "contraindications": "Can cause contact dermatitis or sensitization in some users, particularly at higher concentrations or with prolonged use.",
+      "interactions": [
+        {
+          "note": "Combining multiple actives increases irritation risk; introduce gradually.",
+          "with": "Retinoids, AHAs/BHAs"
+        }
+      ],
+      "usage_notes": "Often used in cycles (e.g. a few months on, break) due to sensitization risk with prolonged continuous use."
+    },
+    {
+      "id": "tranexamic-acid",
+      "name": "Tranexamic Acid",
+      "aliases": [],
+      "category": "Brightening",
+      "benefits": "Reduces melanin production by interrupting the pathway that triggers pigment overproduction; particularly effective for melasma.",
+      "contraindications": "Topical use is generally well tolerated; distinct from oral tranexamic acid, which has separate systemic contraindications (clotting risk) not applicable to skincare use.",
+      "interactions": [
+        {
+          "note": "Frequently combined in melasma-targeted formulas; considered complementary rather than conflicting.",
+          "with": "Niacinamide, vitamin C, alpha arbutin"
+        }
+      ],
+      "usage_notes": "Often paired with niacinamide in commercial melasma-focused serums."
+    },
+    {
+      "id": "benzoyl-peroxide",
+      "name": "Benzoyl Peroxide",
+      "aliases": [
+        "BPO"
+      ],
+      "category": "Acne treatment",
+      "benefits": "Kills acne-causing bacteria (C. acnes) and has mild exfoliating properties; one of the most effective OTC acne treatments.",
+      "contraindications": "Can bleach fabrics and hair; frequently causes dryness and peeling, especially when starting.",
+      "interactions": [
+        {
+          "note": "Can oxidize and deactivate certain retinoids (notably tretinoin) if applied in the same step; adapalene is more stable with BPO. Best used at separate times of day.",
+          "with": "Retinoids (especially tretinoin)"
+        },
+        {
+          "note": "Can oxidize and reduce the effectiveness of L-ascorbic acid; use at different times of day.",
+          "with": "Vitamin C"
+        },
+        {
+          "note": "Combining increases dryness and irritation significantly; introduce gradually and consider alternating rather than layering.",
+          "with": "AHAs/BHAs"
+        }
+      ],
+      "usage_notes": "Start with lower concentrations (2.5%) since efficacy doesn't scale much with higher % but irritation does."
+    },
+    {
+      "id": "sulfur",
+      "name": "Sulfur",
+      "aliases": [],
+      "category": "Acne treatment",
+      "benefits": "Has antibacterial and mild keratolytic properties, drying out active blemishes; a classic acne spot treatment.",
+      "contraindications": "Distinctive smell; can be drying and occasionally irritating with frequent use.",
+      "interactions": [],
+      "usage_notes": "Often used as a targeted spot treatment or mask rather than all-over daily wear."
+    },
+    {
+      "id": "zinc-pca",
+      "name": "Zinc PCA",
+      "aliases": [],
+      "category": "Oil control / acne support",
+      "benefits": "Helps regulate sebum production and has mild antibacterial properties, supporting acne-prone and oily skin routines.",
+      "contraindications": "Very well tolerated.",
+      "interactions": [],
+      "usage_notes": "Commonly included in oil-control serums and moisturizers for combination/oily skin."
+    },
+    {
+      "id": "phenoxyethanol",
+      "name": "Phenoxyethanol",
+      "aliases": [],
+      "category": "Preservative",
+      "benefits": "A broad-spectrum preservative that prevents microbial growth in water-based formulas, extending shelf life and product safety.",
+      "contraindications": "Considered safe at regulated concentrations (typically capped around 1%); rare contact sensitivity reported.",
+      "interactions": [],
+      "usage_notes": "One of the most common modern preservatives, often used as a paraben alternative."
+    },
+    {
+      "id": "methylparaben",
+      "name": "Methylparaben",
+      "aliases": [
+        "Paraben"
+      ],
+      "category": "Preservative",
+      "benefits": "An effective, long-used broad-spectrum preservative that prevents microbial and fungal growth in cosmetic formulas.",
+      "contraindications": "Some consumer concern over endocrine-disrupting potential, though major regulatory bodies (FDA, EU) consider it safe at approved concentrations; rare contact allergy.",
+      "interactions": [],
+      "usage_notes": "Increasingly replaced by paraben-free preservative systems due to consumer preference rather than confirmed safety issues."
+    },
+    {
+      "id": "sodium-benzoate",
+      "name": "Sodium Benzoate",
+      "aliases": [],
+      "category": "Preservative",
+      "benefits": "A preservative effective against yeast and mold, often used alongside other preservatives for broad-spectrum protection.",
+      "contraindications": "Considered safe at cosmetic-use concentrations; rare sensitivity reported.",
+      "interactions": [
+        {
+          "note": "In combination with ascorbic acid and heat/light, trace benzene formation has been studied in beverages; the concern is generally not considered significant in leave-on cosmetic formulas but is a known chemical interaction to be aware of.",
+          "with": "Vitamin C (ascorbic acid)"
+        }
+      ],
+      "usage_notes": "Commonly paired with potassium sorbate for broader-spectrum preservation."
+    },
+    {
+      "id": "potassium-sorbate",
+      "name": "Potassium Sorbate",
+      "aliases": [],
+      "category": "Preservative",
+      "benefits": "A mild preservative primarily effective against mold and yeast, often combined with other preservatives for full-spectrum protection.",
+      "contraindications": "Considered safe at cosmetic concentrations; rare contact sensitivity.",
+      "interactions": [],
+      "usage_notes": "Frequently paired with sodium benzoate or phenoxyethanol."
+    },
+    {
+      "id": "dimethicone",
+      "name": "Dimethicone",
+      "aliases": [
+        "Silicone"
+      ],
+      "category": "Occlusive / texture agent",
+      "benefits": "Forms a breathable protective layer that smooths texture, reduces transepidermal water loss, and gives products a silky finish.",
+      "contraindications": "Non-comedogenic despite some misconceptions; very rare sensitivity.",
+      "interactions": [],
+      "usage_notes": "Common in primers, moisturizers, and sunscreens for smoothing effect; safe for most skin types including acne-prone."
+    },
+    {
+      "id": "cyclopentasiloxane",
+      "name": "Cyclopentasiloxane",
+      "aliases": [
+        "Cyclic silicone"
+      ],
+      "category": "Texture agent",
+      "benefits": "A lightweight, fast-evaporating silicone that gives products a silky, non-greasy after-feel without heavy residue.",
+      "contraindications": "Generally well tolerated; some environmental persistence concerns have led certain regions to restrict use in rinse-off products.",
+      "interactions": [],
+      "usage_notes": "Common in primers and lightweight moisturizers."
+    },
+    {
+      "id": "snail-mucin",
+      "name": "Snail Mucin",
+      "aliases": [
+        "Snail Secretion Filtrate"
+      ],
+      "category": "Hydrating / repair",
+      "benefits": "Contains glycoproteins, hyaluronic acid, and antioxidants that support hydration, mild exfoliation, and skin repair.",
+      "contraindications": "Rare snail/mollusk-related allergy reported; otherwise well tolerated.",
+      "interactions": [],
+      "usage_notes": "A staple of Korean skincare routines, often used as an essence layered under moisturizer."
+    },
+    {
+      "id": "caffeine",
+      "name": "Caffeine",
+      "aliases": [],
+      "category": "Antioxidant / de-puffing",
+      "benefits": "Constricts blood vessels temporarily, reducing puffiness (especially under eyes), and provides antioxidant benefits.",
+      "contraindications": "Very well tolerated topically; effects on puffiness are temporary.",
+      "interactions": [],
+      "usage_notes": "Common in eye creams and de-puffing serums, often used chilled for extra effect."
+    },
+    {
+      "id": "hydroquinone",
+      "name": "Hydroquinone",
+      "aliases": [],
+      "category": "Brightening (prescription-strength)",
+      "benefits": "The gold-standard tyrosinase inhibitor for treating hyperpigmentation and melasma; more potent than most alternative brighteners.",
+      "contraindications": "Risk of ochronosis (paradoxical darkening) with prolonged, high-concentration, or unsupervised use; banned or restricted OTC in some countries (including parts of the EU) due to this risk; regulated as prescription-only in the US above 2%.",
+      "interactions": [
+        {
+          "note": "Often prescribed together (e.g. Kligman's formula combines hydroquinone, tretinoin, and a corticosteroid) under medical supervision, since retinoids enhance hydroquinone's penetration and efficacy.",
+          "with": "Retinoids"
+        }
+      ],
+      "usage_notes": "Best used under dermatologist supervision, typically in cycles rather than continuous long-term use, with strict daily SPF."
+    },
+    {
+      "id": "4-butylresorcinol",
+      "name": "4-Butylresorcinol",
+      "aliases": [
+        "Rucinol"
+      ],
+      "category": "Brightening",
+      "benefits": "A potent tyrosinase inhibitor considered one of the more effective non-hydroquinone brightening actives, with good tolerability.",
+      "contraindications": "Generally well tolerated; mild irritation possible at higher concentrations.",
+      "interactions": [],
+      "usage_notes": "Increasingly popular in Korean and Japanese brightening serums as a hydroquinone alternative."
+    },
+    {
+      "id": "idebenone",
+      "name": "Idebenone",
+      "aliases": [],
+      "category": "Antioxidant",
+      "benefits": "A synthetic antioxidant related to CoQ10, marketed for strong free-radical protection and support against visible photoaging.",
+      "contraindications": "Very well tolerated; premium ingredient with less extensive long-term independent research than vitamin C or E.",
+      "interactions": [],
+      "usage_notes": "Often found in higher-end anti-aging serums, sometimes combined with other antioxidants."
+    },
+    {
+      "id": "fragrance",
+      "name": "Fragrance (Parfum)",
+      "aliases": [
+        "Parfum"
+      ],
+      "category": "Fragrance",
+      "benefits": "Improves the sensory experience of a product; provides no skin benefit on its own.",
+      "contraindications": "One of the most common causes of allergic contact dermatitis and irritation in cosmetics; those with sensitive or reactive skin are generally advised to choose fragrance-free products, especially for leave-on facial products.",
+      "interactions": [
+        {
+          "note": "Fragranced formulas layered with irritating actives compound the risk of reaction; sensitive users should minimize fragrance exposure when using strong actives.",
+          "with": "Actives (retinoids, acids, benzoyl peroxide)"
+        }
+      ],
+      "usage_notes": "Look for 'fragrance-free' (not just 'unscented,' which can still contain masking fragrance) if you have reactive skin."
+    },
+    {
+      "id": "lavender-essential-oil",
+      "name": "Lavender Essential Oil",
+      "aliases": [],
+      "category": "Fragrance / essential oil",
+      "benefits": "Provides a calming scent and has mild antimicrobial properties in some formulations.",
+      "contraindications": "A known contact allergen; can cause irritation or sensitization, especially with repeated leave-on use.",
+      "interactions": [],
+      "usage_notes": "Best reserved for rinse-off or low-concentration leave-on products if you have sensitive skin."
+    },
+    {
+      "id": "citrus-essential-oils",
+      "name": "Citrus Essential Oils (Limonene)",
+      "aliases": [
+        "Limonene",
+        "Citrus oils"
+      ],
+      "category": "Fragrance / essential oil",
+      "benefits": "Provides scent and, in some cases, mild antioxidant compounds; largely a sensory rather than functional ingredient.",
+      "contraindications": "Photosensitizing in some forms (notably cold-pressed bergamot and certain citrus oils) and a common contact allergen; avoid on skin before sun exposure.",
+      "interactions": [
+        {
+          "note": "Certain citrus oils (phototoxic furanocoumarin-containing types) can cause burns or hyperpigmentation when skin is exposed to UV after application; use with caution and SPF.",
+          "with": "Sun exposure"
+        }
+      ],
+      "usage_notes": "Check whether a product uses furanocoumarin-free (FCF) citrus oil if sun exposure is a concern."
+    },
+    {
+      "id": "alcohol-denat",
+      "name": "Alcohol Denat (Denatured Alcohol)",
+      "aliases": [
+        "SD Alcohol",
+        "Ethanol"
+      ],
+      "category": "Solvent / astringent",
+      "benefits": "Helps other ingredients penetrate, gives a lightweight fast-drying finish, and has a mattifying, degreasing effect.",
+      "contraindications": "Can be drying and disruptive to the skin barrier with frequent use, especially at high concentrations; not ideal for dry or very sensitive skin.",
+      "interactions": [
+        {
+          "note": "Alcohol-based formulas layered with other drying actives can compound irritation and barrier disruption; those with reactive skin should be cautious combining the two.",
+          "with": "Retinoids, AHAs/BHAs"
+        }
+      ],
+      "usage_notes": "Not all alcohols are drying — fatty alcohols (cetyl, stearyl) are different and are actually emollient; alcohol denat specifically refers to the drying, volatile type."
+    },
+    {
+      "id": "kaolin-clay",
+      "name": "Kaolin Clay",
+      "aliases": [
+        "China clay"
+      ],
+      "category": "Absorbent / mask ingredient",
+      "benefits": "A gentle clay that absorbs excess oil and impurities without being overly drying; suitable for normal to combination skin.",
+      "contraindications": "Can be drying with frequent use on already-dry skin.",
+      "interactions": [],
+      "usage_notes": "Milder than bentonite clay, making it a good option for sensitive or combination skin masks."
+    },
+    {
+      "id": "bentonite-clay",
+      "name": "Bentonite Clay",
+      "aliases": [],
+      "category": "Absorbent / mask ingredient",
+      "benefits": "A highly absorbent clay effective at drawing out excess oil and impurities from congested, oily skin.",
+      "contraindications": "Can be quite drying and stripping, especially with frequent use on dry or sensitive skin.",
+      "interactions": [],
+      "usage_notes": "Best used as an occasional mask rather than a daily product, particularly for oily/acne-prone skin."
+    },
+    {
+      "id": "papain",
+      "name": "Papain",
+      "aliases": [
+        "Papaya enzyme"
+      ],
+      "category": "Exfoliant (enzyme)",
+      "benefits": "A fruit-derived enzyme that gently dissolves dead surface skin cells (proteolytic exfoliation) without the mechanical or acid-based approach of scrubs or AHAs/BHAs.",
+      "contraindications": "Can cause irritation or allergic reaction in those with latex or papaya sensitivities.",
+      "interactions": [
+        {
+          "note": "Combining multiple exfoliation methods compounds irritation risk; enzyme masks are often used as a gentler alternative rather than alongside acids on the same day.",
+          "with": "AHAs/BHAs, retinoids"
+        }
+      ],
+      "usage_notes": "Typically used as an occasional mask (once or twice weekly) rather than a daily leave-on product."
+    },
+    {
+      "id": "trehalose",
+      "name": "Trehalose",
+      "aliases": [],
+      "category": "Humectant",
+      "benefits": "A sugar-derived humectant that hydrates and has been studied for protecting skin cells against environmental stress.",
+      "contraindications": "Very well tolerated.",
+      "interactions": [],
+      "usage_notes": "Often included in hydrating serums and barrier-repair formulas."
+    },
+    {
+      "id": "honey",
+      "name": "Honey (Mel)",
+      "aliases": [
+        "Manuka honey"
+      ],
+      "category": "Humectant / antibacterial",
+      "benefits": "A natural humectant with mild antibacterial and wound-healing properties, historically used for minor skin irritation and acne.",
+      "contraindications": "Rare pollen/bee-product allergy; avoid if allergic.",
+      "interactions": [],
+      "usage_notes": "Manuka honey in particular is prized for stronger antibacterial activity in mask formulations."
+    },
+    {
+      "id": "shea-butter",
+      "name": "Shea Butter",
+      "aliases": [
+        "Butyrospermum Parkii"
+      ],
+      "category": "Emollient",
+      "benefits": "A rich, deeply moisturizing emollient with fatty acids and mild anti-inflammatory compounds, good for very dry skin and body use.",
+      "contraindications": "Moderately comedogenic; those with acne-prone facial skin may want to use it primarily on the body rather than the face.",
+      "interactions": [],
+      "usage_notes": "A common base in rich body butters and balms for dry skin."
+    },
+    {
+      "id": "beta-glucan",
+      "name": "Beta-Glucan",
+      "aliases": [],
+      "category": "Soothing / hydrating",
+      "benefits": "A polysaccharide with strong hydrating, soothing, and mild wound-healing properties; well tolerated even on compromised skin.",
+      "contraindications": "Very well tolerated; minimal known contraindications, making it one of the gentlest actives available.",
+      "interactions": [
+        {
+          "note": "Commonly paired with irritating actives specifically to support barrier recovery and reduce sensitivity, similar to panthenol and centella asiatica.",
+          "with": "Retinoids, AHAs/BHAs"
+        }
+      ],
+      "usage_notes": "A good addition to routines for very reactive or compromised (e.g. post-procedure) skin."
+    }
+  ]
+}
