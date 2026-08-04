@@ -1,0 +1,200 @@
+{
+  "products": [
+    {
+      "id": "cerave-foaming-cleanser",
+      "name": "CeraVe Foaming Facial Cleanser",
+      "brand": "CeraVe",
+      "category": "cleanser",
+      "ingredients": ["Ceramide NP", "Niacinamide", "Hyaluronic Acid"]
+    },
+    {
+      "id": "cetaphil-gentle-cleanser",
+      "name": "Cetaphil Gentle Skin Cleanser",
+      "brand": "Cetaphil",
+      "category": "cleanser",
+      "ingredients": ["Glycerin", "Panthenol"]
+    },
+    {
+      "id": "cerave-hydrating-cleanser",
+      "name": "CeraVe Hydrating Facial Cleanser",
+      "brand": "CeraVe",
+      "category": "cleanser",
+      "ingredients": ["Ceramide NP", "Hyaluronic Acid", "Glycerin"]
+    },
+    {
+      "id": "panoxyl-acne-wash-4",
+      "name": "PanOxyl Acne Foaming Wash 4%",
+      "brand": "PanOxyl",
+      "category": "cleanser",
+      "ingredients": ["Benzoyl Peroxide"]
+    },
+    {
+      "id": "thayers-witch-hazel-toner",
+      "name": "Thayers Witch Hazel Toner",
+      "brand": "Thayers",
+      "category": "toner",
+      "ingredients": ["Aloe Vera", "Glycerin"]
+    },
+    {
+      "id": "paulaschoice-bha-liquid",
+      "name": "Paula's Choice 2% BHA Liquid Exfoliant",
+      "brand": "Paula's Choice",
+      "category": "exfoliant",
+      "ingredients": ["Salicylic Acid", "Green Tea Extract (EGCG)"]
+    },
+    {
+      "id": "ordinary-glycolic-7-toning",
+      "name": "The Ordinary Glycolic Acid 7% Toning Solution",
+      "brand": "The Ordinary",
+      "category": "exfoliant",
+      "ingredients": ["Glycolic Acid", "Aloe Vera"]
+    },
+    {
+      "id": "ordinary-aha-30-bha-2-peel",
+      "name": "The Ordinary AHA 30% + BHA 2% Peeling Solution",
+      "brand": "The Ordinary",
+      "category": "exfoliant",
+      "ingredients": ["Glycolic Acid", "Lactic Acid", "Tartaric Acid", "Citric Acid", "Salicylic Acid"]
+    },
+    {
+      "id": "ordinary-lactic-acid-10-ha",
+      "name": "The Ordinary Lactic Acid 10% + HA 2%",
+      "brand": "The Ordinary",
+      "category": "exfoliant",
+      "ingredients": ["Lactic Acid", "Hyaluronic Acid"]
+    },
+    {
+      "id": "ordinary-mandelic-10-ha",
+      "name": "The Ordinary Mandelic Acid 10% + HA",
+      "brand": "The Ordinary",
+      "category": "exfoliant",
+      "ingredients": ["Mandelic Acid", "Hyaluronic Acid"]
+    },
+    {
+      "id": "skinceuticals-ce-ferulic",
+      "name": "SkinCeuticals C E Ferulic",
+      "brand": "SkinCeuticals",
+      "category": "serum",
+      "ingredients": ["L-Ascorbic Acid", "Tocopherol", "Ferulic Acid"]
+    },
+    {
+      "id": "ordinary-vitc-suspension-23",
+      "name": "The Ordinary Vitamin C Suspension 23% + HA Spheres 2%",
+      "brand": "The Ordinary",
+      "category": "serum",
+      "ingredients": ["L-Ascorbic Acid", "Hyaluronic Acid"]
+    },
+    {
+      "id": "ordinary-niacinamide-10-zinc-1",
+      "name": "The Ordinary Niacinamide 10% + Zinc 1%",
+      "brand": "The Ordinary",
+      "category": "serum",
+      "ingredients": ["Niacinamide", "Zinc PCA"]
+    },
+    {
+      "id": "ordinary-hyaluronic-2-b5",
+      "name": "The Ordinary Hyaluronic Acid 2% + B5",
+      "brand": "The Ordinary",
+      "category": "serum",
+      "ingredients": ["Hyaluronic Acid", "Panthenol"]
+    },
+    {
+      "id": "ordinary-retinol-05-squalane",
+      "name": "The Ordinary Retinol 0.5% in Squalane",
+      "brand": "The Ordinary",
+      "category": "serum",
+      "ingredients": ["Retinol", "Squalane"]
+    },
+    {
+      "id": "ordinary-granactive-retinoid-2",
+      "name": "The Ordinary Granactive Retinoid 2% Emulsion",
+      "brand": "The Ordinary",
+      "category": "serum",
+      "ingredients": ["Retinaldehyde", "Squalane"]
+    },
+    {
+      "id": "differin-adapalene-01",
+      "name": "Differin Adapalene Gel 0.1%",
+      "brand": "Differin",
+      "category": "serum",
+      "ingredients": ["Adapalene"]
+    },
+    {
+      "id": "tretinoin-cream-0025",
+      "name": "Tretinoin Cream 0.025% (Rx)",
+      "brand": "Generic Rx",
+      "category": "serum",
+      "ingredients": ["Tretinoin"]
+    },
+    {
+      "id": "ordinary-azelaic-acid-10",
+      "name": "The Ordinary Azelaic Acid Suspension 10%",
+      "brand": "The Ordinary",
+      "category": "serum",
+      "ingredients": ["Azelaic Acid"]
+    },
+    {
+      "id": "obagi-clear-hydroquinone",
+      "name": "Obagi Nu-Derm Clear",
+      "brand": "Obagi",
+      "category": "serum",
+      "ingredients": ["Hydroquinone"]
+    },
+    {
+      "id": "ordinary-tranexamic-suspension",
+      "name": "The Ordinary Tranexamic Acid + HA",
+      "brand": "The Ordinary",
+      "category": "serum",
+      "ingredients": ["Tranexamic Acid", "Hyaluronic Acid"]
+    },
+    {
+      "id": "cerave-moisturizing-cream",
+      "name": "CeraVe Moisturizing Cream",
+      "brand": "CeraVe",
+      "category": "moisturizer",
+      "ingredients": ["Ceramide NP", "Hyaluronic Acid", "Glycerin"]
+    },
+    {
+      "id": "cerave-pm-lotion",
+      "name": "CeraVe PM Facial Moisturizing Lotion",
+      "brand": "CeraVe",
+      "category": "moisturizer",
+      "ingredients": ["Ceramide NP", "Niacinamide", "Glycerin"]
+    },
+    {
+      "id": "neutrogena-hydroboost",
+      "name": "Neutrogena Hydro Boost Water Gel",
+      "brand": "Neutrogena",
+      "category": "moisturizer",
+      "ingredients": ["Hyaluronic Acid", "Glycerin", "Dimethicone"]
+    },
+    {
+      "id": "larocheposay-anthelios-melt",
+      "name": "La Roche-Posay Anthelios Melt-in Milk SPF 60",
+      "brand": "La Roche-Posay",
+      "category": "sunscreen",
+      "ingredients": ["Avobenzone", "Octinoxate", "Octocrylene", "Homosalate"]
+    },
+    {
+      "id": "eltamd-uv-clear-46",
+      "name": "EltaMD UV Clear SPF 46",
+      "brand": "EltaMD",
+      "category": "sunscreen",
+      "ingredients": ["Zinc Oxide", "Niacinamide"]
+    },
+    {
+      "id": "supergoop-unseen-sunscreen",
+      "name": "Supergoop Unseen Sunscreen SPF 40",
+      "brand": "Supergoop",
+      "category": "sunscreen",
+      "ingredients": ["Avobenzone", "Homosalate", "Octisalate"]
+    },
+    {
+      "id": "biore-uv-aqua-rich",
+      "name": "Biore UV Aqua Rich Watery Essence SPF 50",
+      "brand": "Biore",
+      "category": "sunscreen",
+      "ingredients": ["Tinosorb S", "Octinoxate"]
+    }
+  ]
+}

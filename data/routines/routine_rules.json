@@ -1,0 +1,66 @@
+{
+  "step_order": ["cleanser", "toner", "exfoliant", "serum", "moisturizer", "sunscreen"],
+  "am_pm_availability": {
+    "cleanser": ["am", "pm"],
+    "toner": ["am", "pm"],
+    "exfoliant": ["pm"],
+    "serum": ["am", "pm"],
+    "moisturizer": ["am", "pm"],
+    "sunscreen": ["am"]
+  },
+  "base_steps": {
+    "am": ["cleanser", "moisturizer", "sunscreen"],
+    "pm": ["cleanser", "moisturizer"]
+  },
+  "skin_type_notes": {
+    "oily": "Favor gel or foaming cleansers and lightweight, oil-free moisturizers.",
+    "dry": "Favor cream or gel cleansers and richer, ceramide-containing moisturizers.",
+    "combination": "Balance a gentle gel cleanser with a moisturizer that isn't too heavy or too light.",
+    "sensitive": "Favor fragrance-free formulas and introduce new steps one at a time.",
+    "normal": "Most gentle cleanser and moisturizer textures should work well."
+  },
+  "concern_serum_map": {
+    "acne": {
+      "category": "exfoliant",
+      "slot": "pm",
+      "frequency": "start 2-3 nights/week, increase gradually if tolerated",
+      "ingredient_class": "salicylic acid (BHA)",
+      "note": "A BHA exfoliant a few nights a week can help manage clogged pores; avoid pairing with other exfoliating acids the same night."
+    },
+    "hyperpigmentation": {
+      "category": "serum",
+      "slot": "am",
+      "frequency": "daily",
+      "ingredient_class": "vitamin C or niacinamide",
+      "note": "A brightening serum in the morning, worn under sunscreen, supports fading dark spots over time."
+    },
+    "aging": {
+      "category": "serum",
+      "slot": "pm",
+      "frequency": "start 2-3 nights/week, increase gradually if tolerated",
+      "ingredient_class": "retinoid",
+      "note": "A retinoid at night is the best-evidenced ingredient class for fine lines and texture; ease in slowly."
+    },
+    "dryness": {
+      "category": "serum",
+      "slot": "pm",
+      "frequency": "daily",
+      "ingredient_class": "hyaluronic acid or ceramide serum",
+      "note": "A hydrating serum applied to damp skin before moisturizer can help reinforce the barrier."
+    },
+    "redness": {
+      "category": "serum",
+      "slot": "pm",
+      "frequency": "daily",
+      "ingredient_class": "niacinamide or centella asiatica",
+      "note": "A soothing, barrier-supporting serum can help calm reactive skin over time."
+    },
+    "large_pores": {
+      "category": "serum",
+      "slot": "am",
+      "frequency": "daily",
+      "ingredient_class": "niacinamide",
+      "note": "Niacinamide can help regulate oil production and the visible appearance of pores over time."
+    }
+  }
+}
